@@ -2,7 +2,7 @@ App Link:https://jaganpjagannath-svg.github.io/smartbride-project/
 
 Credit-Card-Approval-Prediction
 
-Demo video Link: https://drive.google.com/file/d/14mG5OnQda9wjfkpvsl2sl_zLaqzNpbWM/view?usp=drive_link
+Demo video Link: https://youtu.be/kOga7oni1tA?si=1eDx06P-qs9bjFoq
 
 Repository Structure
 
