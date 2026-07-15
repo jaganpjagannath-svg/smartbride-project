@@ -1,4 +1,4 @@
-App Link:https://jaganpjagannath-svg.github.io/smartbride-project/
+Github Link:https://github.com/jaganpjagannath-svg/smartbride-project
 
 Credit-Card-Approval-Prediction
 
